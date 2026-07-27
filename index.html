@@ -1,0 +1,1439 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kitchen Mine | Premium Modular Kitchen Design in Pune</title>
+  <!-- SEO Meta -->
+  <meta name="description" content="Kitchen Mine - Premium modular kitchen design and interior solutions in Pune. Bespoke, elegant, and crafted for the modern home. Call 08048034436." />
+  <link rel="canonical" href="https://www.kitchenminepune.in/" />
+  <meta property="og:title" content="Kitchen Mine – Premium Modular Kitchen Design Pune" />
+  <meta property="og:description" content="Bespoke modular kitchens and interior design. Experience luxury and craftsmanship with Kitchen Mine." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Kitchen Mine",
+      "url": "https://www.kitchenminepune.in/",
+      "logo": "https://www.kitchenminepune.in/logo.png",
+      "telephone": "+919822596124",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Pune",
+        "addressCountry": "IN"
+      }
+    }
+  </script>
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,200;14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <style>
+    /* ===== BASE ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { overflow-x: clip; width: 100%; max-width: 100%; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #FFFFFF;
+      color: #222222;
+      overflow-x: clip;
+      width: 100%;
+      max-width: 100%;
+      position: relative;
+      cursor: default;
+    }
+    img { max-width: 100%; }
+    #hero { overflow: hidden; }
+    h1, h2, h3, h4, .playfair {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+    }
+    /* Primary brand color: Red (from logo) */
+    .brand-gold { color: rgb(193, 24, 24); }
+    .bg-brand-gold { background: rgb(193, 24, 24); }
+    .border-brand-gold { border-color: rgb(193, 24, 24); }
+    .btn-brand-gold {
+      background: rgb(193, 24, 24);
+      border: 1.5px solid rgb(193, 24, 24);
+      color: #fff;
+      transition: all 0.3s ease;
+    }
+    .btn-brand-gold:hover {
+      background: transparent;
+      color: rgb(193, 24, 24);
+      box-shadow: 0 0 30px rgba(193, 24, 24, 0.3);
+    }
+    .text-charcoal { color: #222222; }
+    a, button { transition: all 0.3s ease; }
+    .glass {
+      background: rgba(255,255,245,0.1);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,245,0.15);
+      box-shadow: 0 20px 40px -12px rgba(0,0,0,0.2);
+    }
+    .glass-card {
+      background: rgba(255, 255, 245, 0.7);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(193, 24, 24, 0.2);
+      border-radius: 28px;
+      box-shadow: 0 30px 50px -20px rgba(0,0,0,0.15);
+      transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .glass-card:hover {
+      transform: translateY(-12px) scale(1.01);
+      box-shadow: 0 50px 80px -30px rgba(193, 24, 24, 0.25);
+      border-color: rgb(193, 24, 24);
+    }
+    .section-padding { padding: 100px 0; }
+    @media (max-width: 768px) { .section-padding { padding: 60px 0; } }
+ 
+    /* ===== CUSTOM CURSOR ===== */
+    .custom-cursor {
+      width: 32px; height: 32px;
+      border: 2px solid rgb(193, 24, 24);
+      border-radius: 50%;
+      position: fixed;
+      pointer-events: none;
+      z-index: 99999;
+      transition: width 0.2s, height 0.2s, background 0.2s;
+      mix-blend-mode: difference;
+    }
+    .custom-cursor.hover { width: 56px; height: 56px; background: rgba(193, 24, 24, 0.2); }
+ 
+    /* ===== NAV ===== */
+    .navbar-premium {
+      background: transparent;
+      transition: all 0.4s ease;
+      padding: 20px 0;
+      z-index: 1050;
+    }
+    .navbar-premium.scrolled {
+      background: rgba(26, 23, 21, 0.92);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      padding: 12px 0;
+      box-shadow: 0 10px 40px -10px rgba(0,0,0,0.3);
+    }
+    .navbar-premium .nav-link {
+      color: #FFFFFF !important;
+      font-weight: 300;
+      letter-spacing: 0.04em;
+      padding: 0.5rem 1.2rem !important;
+      border-radius: 40px;
+      transition: 0.3s;
+      font-size: 0.95rem;
+    }
+    .navbar-premium .nav-link:hover {
+      background: rgba(193, 24, 24, 0.15);
+      color: rgb(193, 24, 24) !important;
+    }
+    .navbar-premium .dropdown-menu {
+      background: rgba(26, 23, 21, 0.95);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(193, 24, 24, 0.2);
+      border-radius: 24px;
+      padding: 16px 0;
+    }
+    .navbar-premium .dropdown-item {
+      color: #e8e0d8;
+      font-weight: 300;
+      padding: 10px 28px;
+      transition: 0.2s;
+    }
+    .navbar-premium .dropdown-item:hover {
+      background: rgba(193, 24, 24, 0.1);
+      color: rgb(193, 24, 24);
+      padding-left: 34px;
+    }
+ 
+    /* ===== LOGO: "pati" style - two lines centered between header ===== */
+    .logo-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      line-height: 1.05;
+      padding: 4px 0;
+    }
+    .logo-wrapper .logo-line1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      letter-spacing: 0.04em;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+    .logo-wrapper .logo-line2 {
+      font-size: 1.1rem;
+      font-weight: 300;
+      letter-spacing: 0.15em;
+      color: rgb(193, 24, 24);
+      margin-top: -2px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+    .logo-wrapper .logo-line2 span {
+      color: #FFFFFF;
+      font-weight: 400;
+    }
+    @media (max-width: 576px) {
+      .logo-wrapper .logo-line1 { font-size: 1.6rem; }
+      .logo-wrapper .logo-line2 { font-size: 0.9rem; }
+    }
+ 
+/* ===== HERO (split layout) ===== */
+    #hero {
+      position: relative;
+      padding: 5px 0 190px;
+      overflow: hidden;
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 55%, #F8F8F8 100%);
+    }
+    #hero::before {
+      content: '';
+      position: absolute;
+      top: -120px; right: -160px;
+      width: 560px; height: 560px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(193, 24, 24, 0.16) 0%, rgba(193, 24, 24, 0) 70%);
+      z-index: 0;
+    }
+    #hero::after {
+      content: '';
+      position: absolute;
+      bottom: -100px; left: -140px;
+      width: 420px; height: 420px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(17,17,17,0.05) 0%, rgba(17,17,17,0) 70%);
+      z-index: 0;
+    }
+    .hero-grid {
+      position: relative; z-index: 2;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      align-items: start;
+      gap: 50px;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(193, 24, 24, 0.1); color: rgb(193, 24, 24);
+      border: 1px solid rgba(193, 24, 24,   0.3);
+      padding: 9px 22px; border-radius: 50px;
+      font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em;
+      margin-bottom: 26px;
+    }
+    .hero-title {
+      font-size: 3.6rem; line-height: 1.12; font-weight: 700;
+      color: #222222; max-width: 640px; min-height: 210px;
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+    .hero-title .gold { color: rgb(193, 24, 24); font-style: italic; }
+    .hero-desc {
+      font-size: 1.12rem; font-weight: 300; color: #5c574f;
+      max-width: 520px; margin-top: 22px; line-height: 1.75; min-height: 84px;
+      transition: opacity 0.45s ease;
+    }
+    .hero-fade-out { opacity: 0; transform: translateY(14px); }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 36px; }
+    .btn-gold-solid, .btn-gold-outline {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 16px 34px; border-radius: 60px;
+      font-weight: 600; letter-spacing: 0.03em; font-size: 0.95rem;
+      text-decoration: none; position: relative; overflow: hidden;
+      transition: all 0.35s cubic-bezier(0.23,1,0.32,1);
+    }
+    .btn-gold-solid {
+      background: linear-gradient(135deg, rgb(193, 24, 24), #5a183b);
+      color: #fff; box-shadow: 0 14px 30px -10px rgba(193, 24, 24, 0.55);
+    }
+    .btn-gold-solid:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -10px rgba(193, 24, 24, 0.7); color: #fff; }
+    .btn-gold-outline {
+      background: transparent; color: #222222; border: 1.5px solid #222222;
+    }
+    .btn-gold-outline:hover { background: rgb(193, 24, 24); color: #fff; border-color: rgb(193, 24, 24); transform: translateY(-4px); }
+    .btn-ripple { position: absolute; border-radius: 50%; background: rgba(255,255,255,0.5); transform: scale(0); animation: rippleAnim 0.6s linear; pointer-events: none; }
+    @keyframes rippleAnim { to { transform: scale(3); opacity: 0; } }
+ 
+    .hero-mini-stats { display: flex; gap: 34px; margin-top: 48px; flex-wrap: wrap; }
+    .hero-mini-stats div { display: flex; align-items: baseline; gap: 4px; }
+    .hero-mini-stats .num { font-family: 'Playfair Display', serif; font-size: 1.9rem; font-weight: 700; color: rgb(193, 24, 24); }
+    .hero-mini-stats small { display: block; width: 100%; color: #8a8479; font-weight: 300; font-size: 0.78rem; letter-spacing: 0.03em; margin-top: 2px; }
+ 
+    .hero-right { position: relative; }
+    .hero-image-wrap { position: relative; max-width: 600px; margin: 0 auto; }
+    .hero-glass-decor {
+      position: absolute; top: -30px; right: -30px; width: 220px; height: 220px;
+      border-radius: 50%; background: rgba(193, 24, 24, 0.12);
+      backdrop-filter: blur(10px); border: 1px solid rgba(193, 24, 24, 0.25);
+      z-index: 0;
+    }
+    .hero-img-frame {
+      position: relative; border-radius: 32px; overflow: hidden;
+      box-shadow: 0 50px 90px -30px rgba(20,18,17,0.35);
+      border: 6px solid #ffffff; outline: 2px solid rgba(193, 24, 24, 0.4);
+      animation: heroFloat 5s ease-in-out infinite;
+      z-index: 1;
+    }
+    .hero-img-frame img { width: 100%; height: 400px; object-fit: cover; display: block; transition: opacity 0.5s ease; }
+    @keyframes heroFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-18px); } }
+    .hero-gold-accent {
+      position: absolute; bottom: -24px; left: -24px; width: 130px; height: 130px;
+      border: 3px solid rgb(193, 24, 24); border-radius: 24px; z-index: 0;
+    }
+    .hero-arrow {
+      position: absolute; top: 50%; transform: translateY(-50%);
+      width: 50px; height: 50px; border-radius: 50%; border: 1.5px solid #ddd7cd;
+      background: #fff; color: #222222; display: flex; align-items: center; justify-content: center;
+      cursor: pointer; transition: all 0.3s; z-index: 3; box-shadow: 0 10px 24px -10px rgba(0,0,0,0.2);
+    }
+    .hero-arrow:hover { background: rgb(193, 24, 24); border-color: rgb(193, 24, 24); color: #fff; }
+    .hero-arrow.prev { left: -6px; }
+    .hero-arrow.next { right: -6px; }
+    .hero-dots { display: flex; gap: 10px; margin-top: 44px; }
+    .hero-dots button { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid rgb(193, 24, 24); background: transparent; padding: 0; cursor: pointer; transition: all 0.3s; }
+    .hero-dots button.active { background: rgb(193, 24, 24); width: 30px; border-radius: 6px; }
+    .hero-progress { height: 3px; background: rgba(193, 24, 24, 0.15); border-radius: 4px; margin-top: 14px; width: 130px; overflow: hidden; }
+    .hero-progress-bar { height: 100%; width: 0%; background: rgb(193, 24, 24); }
+ 
+    @media (max-width: 992px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .hero-badge, .hero-btns, .hero-mini-stats, .hero-dots { justify-content: center; }
+      .hero-title, .hero-desc { max-width: 100%; margin-left: auto; margin-right: auto; }
+      .hero-image-wrap { margin-top: 50px; }
+      .hero-arrow { display: none; }
+    }
+    @media (max-width: 576px) {
+      #hero { padding: 130px 0 170px; }
+      .hero-title { font-size: 2.3rem; min-height: 0; }
+      .hero-img-frame img { height: 260px; }
+    }
+ 
+    /* floating shapes (legacy, unused but kept safe) */
+    .float-shape { display: none; }
+ 
+    /* ===== STATS (overlapping cards) ===== */
+    .stats-overlap { position: relative; z-index: 3; margin-top: -130px; margin-bottom: 60px; }
+    .stat-card {
+      background: linear-gradient(150deg, rgb(193, 24, 24) 0%, #5a183b 100%);
+      border-radius: 24px; padding: 34px 20px; text-align: center; color: #fff;
+      box-shadow: 0 30px 60px -20px rgba(193, 24, 24, 0.45);
+      transition: all 0.4s cubic-bezier(0.23,1,0.32,1);
+    }
+    .stat-card:hover { transform: translateY(-10px); box-shadow: 0 40px 70px -18px rgba(193, 24, 24, 0.6); }
+    .stat-card i { font-size: 1.8rem; margin-bottom: 12px; opacity: 0.9; }
+    .stat-number {
+      font-size: 2.8rem; font-weight: 700; font-family: 'Playfair Display', serif; color: #fff;
+      line-height: 1;
+    }
+    .stat-label { font-weight: 300; color: rgba(255,255,255,0.9); letter-spacing: 0.03em; margin-top: 6px; font-size: 0.92rem; }
+ 
+ 
+    /* ===== GALLERY GRID with hover info ===== */
+    .gallery-item {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .gallery-item .overlay-info {
+      position: absolute;
+      inset: 0;
+      background: rgba(10, 8, 7, 0.7);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      opacity: 0;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+      transform: scale(0.95);
+      color: #fff;
+      text-align: center;
+    }
+    .gallery-item:hover .overlay-info {
+      opacity: 1;
+      transform: scale(1);
+    }
+    .gallery-item:hover img {
+      transform: scale(1.08);
+    }
+    .gallery-item .overlay-info h4 {
+      font-family: 'Playfair Display', serif;
+      color: rgb(193, 24, 24);
+      margin-bottom: 8px;
+    }
+    .gallery-item .overlay-info p {
+      font-weight: 300;
+      font-size: 0.95rem;
+      max-width: 90%;
+      margin: 0 auto;
+    }
+    .gallery-item .overlay-info .badge-red {
+      background: rgb(193, 24, 24);
+      color: #fff;
+      padding: 4px 16px;
+      border-radius: 40px;
+      font-weight: 300;
+      letter-spacing: 0.06em;
+      font-size: 0.75rem;
+      margin-top: 10px;
+    }
+ 
+    /* ===== FOOTER ===== */
+    .footer-lux {
+      background: #111111;
+      color: #cbc4bc;
+      padding: 60px 0 30px;
+    }
+    .footer-lux a { color: #cbc4bc; text-decoration: none; transition: 0.2s; }
+    .footer-lux a:hover { color: rgb(193, 24, 24); padding-left: 4px; }
+    .footer-lux .border-red { border-color: rgb(193, 24, 24)   ; }
+ 
+    /* ===== ABOUT IMAGE (no crop, golden frame, parallax) ===== */
+    .about-img-frame { position: relative; }
+    .about-gold-frame {
+      position: absolute; top: 20px; left: -20px; width: 100%; height: 100%;
+      border: 3px solid rgb(193, 24, 24); border-radius: 24px; z-index: 0;
+    }
+    .about-img {
+      position: relative; z-index: 1; width: 100%; height: auto; display: block;
+      border-radius: 24px; box-shadow: 0 40px 70px -24px rgba(20,18,17,0.3);
+      will-change: transform;
+    }
+ 
+    /* ===== MISSION & VISION ===== */
+    .mv-card {
+      background: linear-gradient(150deg, rgb(193, 24, 24) 0%, #5a183b 100%);
+      border-radius: 28px; padding: 44px 38px; color: #fff;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 30px 60px -24px rgba(193, 24, 24, 0.5);
+      transition: all 0.4s cubic-bezier(0.23,1,0.32,1);
+    }
+    .mv-card:hover { transform: translateY(-10px); box-shadow: 0 40px 80px -20px rgba(193, 24, 24, 0.6); }
+    .mv-card .mv-icon { font-size: 2.2rem; margin-bottom: 20px; background: rgba(255,255,255,0.18); width: 68px; height: 68px; border-radius: 18px; display: flex; align-items: center; justify-content: center; }
+    .mv-card h3 { margin-bottom: 16px; }
+    .mv-card p { font-weight: 300; line-height: 1.8; color: rgba(255,255,255,0.92); margin: 0; }
+ 
+    /* ===== PREMIUM SERVICE CARDS ===== */
+    .service-card-lux {
+      background: #fff; border: 1.5px solid rgba(193, 24, 24, 0.35); border-radius: 26px;
+      overflow: hidden; box-shadow: 0 24px 50px -20px rgba(20,18,17,0.15);
+      transition: all 0.4s cubic-bezier(0.23,1,0.32,1); height: 100%;
+    }
+    .service-card-lux:hover { transform: translateY(-12px); box-shadow: 0 40px 70px -18px rgba(193, 24, 24, 0.35); border-color: rgb(193, 24, 24); }
+    .scl-img { position: relative; height: 230px; overflow: hidden; }
+    .scl-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s cubic-bezier(0.23,1,0.32,1); }
+    .service-card-lux:hover .scl-img img { transform: scale(1.12); }
+    .scl-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(17,17,17,0) 40%, rgba(17,17,17,0.55) 100%); }
+    .scl-icon {
+      position: absolute; bottom: 16px; left: 16px; z-index: 2;
+      width: 52px; height: 52px; border-radius: 16px; background: rgb(193, 24, 24); color: #fff;
+      display: flex; align-items: center; justify-content: center; font-size: 1.25rem;
+      box-shadow: 0 10px 20px -6px rgba(193, 24, 24, 0.6);
+    }
+    .scl-body { padding: 28px 26px 30px; text-align: center; }
+    .scl-body h4 { color: #222222; margin-bottom: 10px; }
+    .scl-body p { color: #7a746c; font-weight: 300; margin-bottom: 18px; }
+    .scl-btn { display: inline-flex; align-items: center; gap: 8px; color: rgb(193, 24, 24); font-weight: 600; text-decoration: none; font-size: 0.92rem; transition: gap 0.3s; }
+    .scl-btn:hover { gap: 14px; color: #5a183b; }
+ 
+    /* ===== PROCESS TIMELINE ===== */
+    .process-timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; position: relative; }
+    .process-timeline::before {
+      content: ''; position: absolute; top: 76px; left: 12%; right: 12%; height: 2px;
+      background: repeating-linear-gradient(90deg, rgb(193, 24, 24) 0 10px, transparent 10px 20px);
+    }
+    .process-step { position: relative; text-align: center; background: #fff; border-radius: 22px; padding: 34px 20px 26px; box-shadow: 0 20px 44px -22px rgba(20,18,17,0.16); }
+    .ps-num { position: absolute; top: -16px; left: 50%; transform: translateX(-50%); width: 34px; height: 34px; border-radius: 50%; background: #111111; color: rgb(193, 24, 24); font-weight: 700; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; }
+    .ps-icon { font-size: 2rem; color: rgb(193, 24, 24); margin: 16px 0 14px; display: block; }
+    .process-step h5 { color: #222222; margin-bottom: 8px; }
+    .process-step p { color: #7a746c; font-weight: 300; font-size: 0.9rem; margin: 0; }
+    @media (max-width: 768px) {
+      .process-timeline { grid-template-columns: 1fr 1fr; }
+      .process-timeline::before { display: none; }
+    }
+    @media (max-width: 480px) {
+      .process-timeline { grid-template-columns: 1fr; }
+    }
+ 
+    /* ===== TESTIMONIALS / GOOGLE REVIEWS SLIDER ===== */
+    .testimonial-card { border-radius: 24px; }
+    .t-stars i { color: rgb(193, 24, 24); font-size: 0.75rem; margin-right: 2px; }
+
+    .g-reviews-wrap { position: relative; max-width: 950px; margin: 0 auto; }
+    .g-reviews-track {
+      display: flex;
+      transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+      will-change: transform;
+    }
+    .g-review-slide {
+      flex: 0 0 100%;
+      max-width: 100%;
+      padding: 0 8px;
+    }
+    @media (min-width: 768px) {
+      .g-review-slide { flex: 0 0 33.333%; max-width: 33.333%; }
+    }
+    .g-review-card {
+      border-radius: 24px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    .g-avatar-initials {
+      width: 54px; height: 54px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: rgb(193, 24, 24);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      border: 2px solid rgba(193, 24, 24, 0.3);
+    }
+    .g-review-text {
+      font-weight: 300;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 5;
+      -webkit-box-orient: vertical;
+    }
+    .g-review-meta { font-size: 0.8rem; color: #888; margin-top: 6px; }
+    .g-reviews-nav {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(193, 24, 24, 0.4);
+      background: #fff;
+      color: rgb(193, 24, 24);
+      display: flex; align-items: center; justify-content: center;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 5;
+      cursor: pointer;
+    }
+    .g-reviews-nav:hover { background: rgb(193, 24, 24); color: #fff; }
+    .g-reviews-nav.prev { left: -21px; }
+    .g-reviews-nav.next { right: -21px; }
+    @media (max-width: 576px) {
+      .g-reviews-nav.prev { left: -6px; }
+      .g-reviews-nav.next { right: -6px; }
+    }
+    .g-reviews-dots { display: flex; justify-content: center; gap: 8px; margin-top: 32px; }
+    .g-reviews-dots button {
+      width: 9px; height: 9px; border-radius: 50%;
+      border: none; background: rgba(193, 24, 24, 0.25);
+      padding: 0; cursor: pointer; transition: 0.3s;
+    }
+    .g-reviews-dots button.active { background: rgb(193, 24, 24); width: 22px; border-radius: 5px; }
+    .g-reviews-loading { text-align: center; padding: 40px 0; color: #888; }
+    .g-badge-google {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: #fff; border: 1px solid #eee; border-radius: 40px;
+      padding: 8px 18px; font-size: 0.9rem; box-shadow: 0 6px 20px -8px rgba(0,0,0,0.15);
+    }
+    .g-badge-google b { font-size: 1rem; }
+ 
+    /* ===== MISC ===== */
+    .img-reveal {
+      overflow: hidden;
+      border-radius: 28px;
+    }
+    .img-reveal img {
+      transition: transform 0.8s cubic-bezier(0.23, 1, 0.32, 1), filter 0.6s;
+      transform: scale(1.02);
+      filter: brightness(0.98);
+    }
+    .img-reveal:hover img { transform: scale(1.08); filter: brightness(1.02); }
+    .progress-bar-scroll {
+      position: fixed;
+      top: 0; left: 0;
+      height: 4px;
+      background: linear-gradient(90deg, rgb(193, 24, 24), #a97f2e);
+      z-index: 99999;
+      width: 0%;
+      transition: width 0.1s;
+    }
+ 
+    @media (max-width: 992px) {
+      #hero .hero-title { font-size: 3.2rem; }
+      .hero-sub { font-size: 1.2rem; }
+      .gallery-item img { height: 240px; }
+    }
+    @media (max-width: 576px) {
+      #hero .hero-title { font-size: 2.4rem; }
+      .typing-text { font-size: 1.2rem; }
+      .gallery-item img { height: 200px; }
+    }
+ 
+    /* =====================================================
+       PREMIUM HEADER (redesigned to match reference)
+    ===================================================== */
+    #siteHeader { position: sticky; top: 0; left: 0; width: 100%; z-index: 1060; box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
+ 
+    /* ---- Top Bar ---- */
+    .top-bar {
+      background: #111111;
+      color: #d7dced;
+      font-size: 0.82rem;
+      max-height: 40px;
+      overflow: hidden;
+      opacity: 1;
+      transition: max-height 0.4s ease, opacity 0.3s ease, padding 0.4s ease;
+    }
+    #siteHeader.scrolled .top-bar { max-height: 0; opacity: 0; }
+    .top-bar .container { display: flex; align-items: center; justify-content: space-between; height: 40px; }
+    .top-bar .tb-info { display: flex; align-items: center; gap: 22px; }
+    .top-bar .tb-info a, .top-bar .tb-info span { color: #d7dced; text-decoration: none; font-weight: 300; letter-spacing: 0.02em; }
+    .top-bar .tb-info a:hover { color: #ffffff; }
+    .top-bar .tb-info i { color: rgb(193, 24, 24); margin-right: 6px; font-size: 0.78rem; }
+    .top-bar .tb-social { display: flex; align-items: center; gap: 8px; }
+    .top-bar .tb-social a {
+      width: 26px; height: 26px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: rgba(255,255,255,0.1); color: #fff; font-size: 0.75rem;
+      transition: all 0.3s;
+    }
+    .top-bar .tb-social a:hover { background: rgb(193, 24, 24); color: #fff; transform: translateY(-2px); }
+    @media (max-width: 860px) { .top-bar .tb-info span.tb-hide-sm { display: none; } }
+    @media (max-width: 576px) { .top-bar { display: none; } }
+ 
+    /* ---- Main Header ---- */
+    .main-nav {
+      background: #ffffff;
+      padding: 14px 0;
+      transition: all 0.35s ease;
+    }
+    #siteHeader.scrolled .main-nav { padding: 10px 0; box-shadow: 0 6px 22px rgba(0,0,0,0.06); }
+    .main-nav .container { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+ 
+    /* logo block */
+    .brand-block { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+    .brand-logo-box {
+      width: 98px; height: 98px; flex-shrink: 0; border-radius: 16px;
+      background: #ffffff;
+      display: flex; align-items: center; justify-content: center;
+      padding: 7px;
+      box-shadow: 0 10px 22px -8px rgba(20,18,17,0.28);
+      transition: all 0.3s;
+    }
+    .brand-logo-box img { width: 100%; height: 100%; object-fit: contain; }
+    #siteHeader.scrolled .brand-logo-box { width: 62px; height: 62px; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.25; }
+    .brand-text .bt-name { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.4rem; color: #222222; letter-spacing: 0.01em; }
+    .brand-text .bt-name span { color: rgb(193, 24, 24); }
+    .brand-text .bt-tag { font-size: 0.74rem; font-weight: 400; letter-spacing: 0.02em; color: #7a746c; }
+    .brand-text .bt-tag .dot { margin: 0 6px; color: #c9c2b8; }
+    .brand-text .bt-tag .bt-premium { font-style: italic; color: #a9a29a; }
+ 
+    /* center nav */
+    .center-nav { display: flex; align-items: center; gap: 4px; list-style: none; margin: 0; padding: 0; }
+    .center-nav > li { position: relative; }
+    .center-nav > li > a {
+      display: flex; align-items: center; gap: 6px;
+      color: #222222; font-weight: 400; letter-spacing: 0.01em; font-size: 0.96rem;
+      padding: 10px 20px; border-radius: 40px; text-decoration: none; transition: 0.3s;
+    }
+    .center-nav > li > a:hover, .center-nav > li.services-item:hover > a { background: rgba(193, 24, 24, 0.1); color: rgb(193, 24, 24); }
+    .center-nav > li.nav-active > a { background: rgba(193, 24, 24, 0.12); color: rgb(193, 24, 24); }
+    .center-nav > li > a i.chev { font-size: 0.6rem; transition: transform 0.3s; }
+    .center-nav > li:hover > a i.chev { transform: rotate(180deg); }
+ 
+    /* right actions */
+    .header-actions { display: flex; align-items: center; gap: 12px; }
+    .btn-quote-gold {
+      display: flex; align-items: center; gap: 8px;
+      background: linear-gradient(135deg, rgb(193, 24, 24), #5a183b 55%, rgb(193, 24, 24));
+      color: #fff; font-weight: 600; letter-spacing: 0.02em; font-size: 0.85rem;
+      padding: 12px 24px; border-radius: 50px; text-decoration: none;
+      box-shadow: 0 8px 20px -6px rgba(193, 24, 24, 0.5);
+      transition: all 0.35s ease; white-space: nowrap;
+    }
+    .btn-quote-gold:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -8px rgba(193, 24, 24, 0.7); color: #fff; }
+    .btn-icon-circle {
+      width: 42px; height: 42px; border-radius: 50%; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      border: 1.5px solid #ddd7cd; color: #222222; text-decoration: none; background: #fff;
+      transition: all 0.3s;
+    }
+    .btn-icon-circle:hover { border-color: rgb(193, 24, 24); background: rgb(193, 24, 24); color: #fff; transform: translateY(-3px); }
+    .btn-icon-circle.wa:hover { border-color: #25D366; background: #25D366; color: #fff; }
+ 
+    /* mobile toggle */
+    .mnav-toggle {
+      display: none; width: 44px; height: 44px; border-radius: 12px; border: 1.5px solid #ddd7cd;
+      background: transparent; color: #222222; font-size: 1.1rem; align-items: center; justify-content: center;
+    }
+ 
+    /* ---- Mega Dropdown ---- */
+    .center-nav > li.services-item::before {
+      /* invisible bridge so the cursor never leaves the hover zone crossing the gap */
+      content: '';
+      position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
+      width: 680px; max-width: 90vw; height: 22px; z-index: 1069;
+    }
+    .mega-dropdown {
+      position: absolute; top: calc(100% + 18px); left: 50%; transform: translateX(-50%) translateY(10px);
+      width: 680px; max-width: 90vw;
+      background: #ffffff; border: 1px solid rgba(193, 24, 24, 0.12); border-radius: 26px;
+      box-shadow: 0 40px 80px -20px rgba(20,18,17,0.25);
+      padding: 26px; display: flex; gap: 14px;
+      opacity: 0; visibility: hidden; pointer-events: none;
+      transition: opacity 0.3s ease 0.05s, transform 0.3s ease 0.05s, visibility 0s linear 0.35s;
+      z-index: 1070;
+    }
+    .center-nav > li.services-item:hover .mega-dropdown,
+    .mega-dropdown.force-open {
+      opacity: 1; visibility: visible; pointer-events: auto; transform: translateX(-50%) translateY(0);
+      transition: opacity 0.3s ease, transform 0.3s ease, visibility 0s;
+    }
+    .mega-item {
+      flex: 1; display: block; text-decoration: none; padding: 22px 18px; border-radius: 18px;
+      background: #FFFFFF; border: 1px solid rgba(20,18,17,0.06);
+      transition: all 0.35s cubic-bezier(0.23,1,0.32,1);
+    }
+    .mega-item:hover {
+      background: rgba(193, 24, 24, 0.06); border-color: rgb(193, 24, 24); transform: translateY(-8px);
+      box-shadow: 0 20px 40px -14px rgba(193, 24, 24, 0.25);
+    }
+    .mega-item .mi-icon {
+      width: 52px; height: 52px; border-radius: 16px; background: rgba(193, 24, 24, 0.1);
+      display: flex; align-items: center; justify-content: center; color: rgb(193, 24, 24); font-size: 1.3rem; margin-bottom: 14px;
+      transition: all 0.35s;
+    }
+    .mega-item:hover .mi-icon { background: rgb(193, 24, 24); color: #fff; transform: scale(1.08) rotate(-6deg); }
+    .mega-item h5 { font-family: 'Playfair Display', serif; color: #222222; font-size: 1.05rem; margin-bottom: 6px; }
+    .mega-item p { color: #7a746c; font-size: 0.82rem; font-weight: 300; line-height: 1.5; margin: 0; }
+    .mega-item .mi-arrow { display: inline-block; margin-top: 12px; color: rgb(193, 24, 24); font-size: 0.78rem; opacity: 0; transform: translateX(-6px); transition: 0.3s; }
+    .mega-item:hover .mi-arrow { opacity: 1; transform: translateX(0); }
+ 
+    /* mobile header layout */
+    @media (max-width: 991px) {
+      .center-nav { position: fixed; top: 0; right: -100%; height: 100vh; width: 82%; max-width: 340px;
+        background: #ffffff; flex-direction: column; align-items: flex-start; padding: 100px 28px 28px; gap: 4px;
+        transition: right 0.4s ease; overflow-y: auto; box-shadow: -20px 0 50px rgba(0,0,0,0.15); z-index: 1200; }
+      .center-nav.open { right: 0; }
+      .center-nav > li { width: 100%; }
+      .center-nav > li > a { width: 100%; padding: 14px 10px; border-radius: 10px; color: #222222; }
+      .mega-dropdown { position: static; width: 100%; transform: none; opacity: 0; visibility: hidden; max-height: 0;
+        padding: 0; margin-top: 0; border: none; box-shadow: none; background: #FFFFFF; flex-direction: column; overflow: hidden; }
+      .center-nav > li.services-item.mob-open .mega-dropdown {
+        opacity: 1; visibility: visible; pointer-events: auto; max-height: 900px; padding: 14px; margin-top: 6px; border-radius: 16px; }
+      .mnav-toggle { display: flex; }
+      .header-actions .btn-quote-gold { display: none; }
+      .nav-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.55); z-index: 1055; opacity: 0; visibility: hidden; transition: 0.3s; }
+      .nav-overlay.open { opacity: 1; visibility: visible; }
+    }
+    @media (max-width: 576px) {
+      .brand-text .bt-name { font-size: 1.1rem; }
+      .brand-text .bt-tag { font-size: 0.62rem; }
+      .brand-logo-box { width: 44px; height: 44px; }
+      .header-actions { gap: 8px; }
+    }
+  
+    /* ===================================================
+       MOBILE RESPONSIVE FIX (added)
+       - centers text content on mobile
+       - keeps header to logo + menu only on mobile
+       - floating call/whatsapp buttons on mobile
+       - fixes mobile nav menu selection/close behaviour
+    =================================================== */
+    @media (max-width: 991px) {
+      .header-actions .btn-icon-circle { display: none !important; }
+    }
+    .mobile-float-actions { display: none; }
+    @media (max-width: 991px) {
+      .mobile-float-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        position: fixed;
+        right: 16px;
+        bottom: 18px;
+        z-index: 1200;
+      }
+      .mobile-float-actions a {
+        width: 54px; height: 54px; border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        color: #fff; font-size: 1.35rem; text-decoration: none;
+        box-shadow: 0 10px 24px -8px rgba(0,0,0,0.45);
+      }
+      .mobile-float-actions a.mfa-call { background: rgb(193, 24, 24); }
+      .mobile-float-actions a.mfa-wa { background: #25D366; }
+    }
+    @media (max-width: 767px) {
+      body { text-align: center; }
+      .hero-btns, .hero-mini-stats, .hero-dots, .hero-badge,
+      .header-actions, .footer-lux .row, .d-flex.align-items-center.gap-3,
+      .top-bar .tb-info, .top-bar .tb-social, .benefit-item, .g-avatar-initials,
+      .brand-block { justify-content: center; }
+      .brand-block { margin: 0 auto; }
+      .benefit-item { flex-direction: column; align-items: center; text-align: center; }
+      .center-nav { text-align: left; }
+      .mega-item, .mv-card, .service-card-lux, .stat-card, .process-step,
+      .glass-card, .testimonial-card, .g-review-card, .faq-item, .quote-card,
+      .team-card { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <!-- PROGRESS BAR -->
+  <div class="progress-bar-scroll" id="scrollProgress"></div>
+ 
+  <!-- CUSTOM CURSOR -->
+  <div class="custom-cursor" id="customCursor"></div>
+  <!-- MOBILE FLOATING CALL / WHATSAPP (added) -->
+  <div class="mobile-float-actions">
+    <a href="tel:+918048034436" class="mfa-call" aria-label="Call us"><i class="fas fa-phone"></i></a>
+    <a href="https://wa.me/919822596124" target="_blank" rel="noopener" class="mfa-wa" aria-label="WhatsApp us"><i class="fab fa-whatsapp"></i></a>
+  </div>
+
+ 
+  <!-- PREMIUM HEADER -->
+  <header id="siteHeader">
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container">
+        <div class="tb-info">
+          <a href="tel:+918048034436"><i class="fas fa-phone"></i>+91 80480 34436</a>
+          <a href="mailto:kitchenmine1@gmail.com" class="tb-hide-sm"><i class="fas fa-envelope"></i>kitchenmine1@gmail.com</a>
+          <span class="tb-hide-sm"><i class="fas fa-map-marker-alt"></i>Sadashiv Peth, Pune</span>
+        </div>
+        <div class="tb-social">
+          <a href="https://www.facebook.com/kitchenminepune.in" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://wa.me/919822596124" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+ 
+    <!-- Main Header -->
+    <nav class="main-nav" id="mainNav">
+      <div class="container">
+        <a class="brand-block" href="index.html">
+          <span class="brand-logo-box"><img src="logo-icon.png" alt="Kitchen Mine Logo" /></span>
+          <span class="brand-text">
+            <span class="bt-name">Kitchen <span>Mine</span></span>
+            <span class="bt-tag">Modular Kitchen &amp; Interiors <span class="dot">&middot;</span> <span class="bt-premium"></span></span>
+          </span>
+        </a>
+ 
+        <button class="mnav-toggle" id="mnavToggle" aria-label="Toggle navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+ 
+        <ul class="center-nav" id="centerNav">
+          <li class="nav-active"><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li class="services-item">
+            <a href="#" id="servicesToggle">Services <i class="fas fa-chevron-down chev"></i></a>
+            <div class="mega-dropdown">
+              <a class="mega-item" href="modular-kitchen.html">
+                <span class="mi-icon"><i class="fas fa-kitchen-set"></i></span>
+                <h5>Modular Kitchen</h5>
+                <p>L-Shape, U-Shape, Island &amp; Parallel kitchens crafted to fit your space and lifestyle.</p>
+                <span class="mi-arrow">Explore <i class="fas fa-arrow-right"></i></span>
+              </a>
+              <a class="mega-item" href="interior-designers.html">
+                <span class="mi-icon"><i class="fas fa-couch"></i></span>
+                <h5>Interior Designers</h5>
+                <p>Residential &amp; commercial interiors — living rooms, bedrooms, false ceilings &amp; more.</p>
+                <span class="mi-arrow">Explore <i class="fas fa-arrow-right"></i></span>
+              </a>
+              <a class="mega-item" href="modular-furniture.html">
+                <span class="mi-icon"><i class="fas fa-chair"></i></span>
+                <h5>Modular Furniture</h5>
+                <p>Custom wardrobes, TV units, storage &amp; dining furniture built to precision.</p>
+                <span class="mi-arrow">Explore <i class="fas fa-arrow-right"></i></span>
+              </a>
+            </div>
+          </li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+ 
+        <div class="header-actions">
+          <a href="contact.html" class="btn-quote-gold"><i class="fas fa-file-invoice"></i> Get Free Quote</a>
+          <a href="tel:+918048034436" class="btn-icon-circle" aria-label="Call us"><i class="fas fa-phone"></i></a>
+          <a href="https://wa.me/919822596124" target="_blank" rel="noopener" class="btn-icon-circle wa" aria-label="WhatsApp us"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+  </header>
+ 
+  <!-- HERO (split layout: left content changes per slide, right image floats) -->
+  <section id="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <span class="hero-badge">✦ PREMIUM MODULAR KITCHEN</span>
+        <h1 class="hero-title" id="heroTitle">Luxury Modular Kitchens <span class="gold">Crafted for Modern Homes</span></h1>
+        <p class="hero-desc" id="heroDesc">Beautiful, functional and space-saving modular kitchens designed with premium materials and expert craftsmanship.</p>
+        <div class="hero-btns">
+          <a href="tel:+918048034436" class="btn-gold-solid"><i class="fas fa-phone"></i> Call Now</a>
+          <a href="contact.html" class="btn-gold-outline" id="heroBtn2">Explore Kitchens</a>
+        </div>
+        <div class="hero-mini-stats">
+          <div><span class="num" data-count="150">0</span>+<small>Projects Delivered</small></div>
+          <div><span class="num" data-count="20">0</span>+<small>Years of Excellence</small></div>
+          <div><span class="num" data-count="97">0</span>%<small>Client Satisfaction</small></div>
+        </div>
+        <div class="d-flex align-items-center gap-3 mt-4">
+          <div class="hero-dots" id="heroDots">
+            <button class="active" data-i="0" aria-label="Slide 1"></button>
+            <button data-i="1" aria-label="Slide 2"></button>
+            <button data-i="2" aria-label="Slide 3"></button>
+          </div>
+          <div class="hero-progress"><div class="hero-progress-bar" id="heroProgressBar"></div></div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-image-wrap">
+          <div class="hero-glass-decor"></div>
+          <div class="hero-img-frame">
+            <img id="heroImg" src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=900&auto=format&fit=crop" alt="Premium modular kitchen" />
+          </div>
+          <div class="hero-gold-accent"></div>
+        </div>
+        <button class="hero-arrow prev" id="heroPrev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+        <button class="hero-arrow next" id="heroNext" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- STATS (overlapping premium gold cards) -->
+  <section class="stats-overlap">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="stat-card">
+            <i class="fas fa-city"></i>
+            <div class="stat-number" data-count="150">0</div>
+            <div class="stat-label">Projects Delivered</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="stat-card">
+            <i class="fas fa-award"></i>
+            <div class="stat-number" data-count="25">0</div>
+            <div class="stat-label">Awards &amp; Recognitions</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="stat-card">
+            <i class="fas fa-face-smile"></i>
+            <div class="stat-number" data-count="97">0</div>
+            <div class="stat-label">Client Satisfaction %</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="400">
+          <div class="stat-card">
+            <i class="fas fa-crown"></i>
+            <div class="stat-number" data-count="20">0</div>
+            <div class="stat-label">Years of Excellence</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ABOUT PREVIEW -->
+  <section class="section-padding" style="background:#FFFFFF;">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <span class="badge bg-brand-gold text-white mb-3 px-4 py-2 rounded-pill">OUR STORY</span>
+          <h2 class="display-4 playfair">From <span class="brand-gold">Autowala's</span> Son to Kitchen Maestro</h2>
+          <p class="text-muted mt-4" style="font-weight:300;line-height:1.8;">Hi, I am Santosh Prakash Jagdale, proud to be an Autowala's son. My journey from a supervisor in the furniture industry to founding Kitchen Mine is driven by practical knowledge and a passion for craftsmanship.</p>
+          <p class="text-muted" style="font-weight:300;">We blend modern design with functional excellence, creating kitchens that are the heart of every home.</p>
+          <a href="#" class="btn-magnetic mt-3" style="border-color:red;color:red;">READ MORE</a>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="about-img-frame">
+            <div class="about-gold-frame"></div>
+            <img id="aboutParallaxImg" src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=800&auto=format&fit=crop" alt="Full view of Kitchen Mine luxury kitchen interior" class="about-img" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- MISSION & VISION -->
+  <section class="section-padding" style="background:#F8F8F8;">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="badge bg-brand-gold text-white px-4 py-2 rounded-pill">WHAT DRIVES US</span>
+        <h2 class="display-4 playfair mt-3">Our <span class="brand-gold">Mission &amp; Vision</span></h2>
+      </div>
+      <div class="row g-4 align-items-stretch">
+        <div class="col-md-6" data-aos="fade-right">
+          <div class="mv-card h-100">
+            <i class="fas fa-bullseye mv-icon"></i>
+            <h3 class="playfair text-white">Our Mission</h3>
+            <p>To design and deliver modular kitchens and interiors that combine premium craftsmanship, smart functionality, and honest pricing — turning every client's vision into a space they love coming home to.</p>
+          </div>
+        </div>
+        <div class="col-md-6" data-aos="fade-left">
+          <div class="mv-card h-100">
+            <i class="fas fa-eye mv-icon"></i>
+            <h3 class="playfair text-white">Our Vision</h3>
+            <p>To be Pune's most trusted name in luxury modular interiors, known for elegant design, uncompromising quality, and a client experience as refined as the kitchens we build.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- SERVICES PREVIEW -->
+  <section class="section-padding" style="background:#FFFFFF;">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="badge bg-brand-gold text-white px-4 py-2 rounded-pill">OUR EXPERTISE</span>
+        <h2 class="display-4 playfair mt-3">Premium <span class="brand-gold">Services</span></h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="flip-up" data-aos-delay="100">
+          <div class="service-card-lux">
+            <div class="scl-img">
+              <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600&auto=format&fit=crop" alt="Modular kitchen service" />
+              <span class="scl-icon"><i class="fas fa-kitchen-set"></i></span>
+            </div>
+            <div class="scl-body">
+              <h4 class="playfair">Modular Kitchen</h4>
+              <p>Ergonomic, elegant, and engineered for the modern epicurean.</p>
+              <a href="gallery.html" class="scl-btn">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-up" data-aos-delay="200">
+          <div class="service-card-lux">
+            <div class="scl-img">
+              <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop" alt="Interior design service" />
+              <span class="scl-icon"><i class="fas fa-couch"></i></span>
+            </div>
+            <div class="scl-body">
+              <h4 class="playfair">Interior Designers</h4>
+              <p>Full-spectrum residential &amp; commercial design with a luxury lens.</p>
+              <a href="gallery.html" class="scl-btn">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-up" data-aos-delay="300">
+          <div class="service-card-lux">
+            <div class="scl-img">
+              <img src="https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?w=600&auto=format&fit=crop" alt="Modular furniture service" />
+              <span class="scl-icon"><i class="fas fa-chair"></i></span>
+            </div>
+            <div class="scl-body">
+              <h4 class="playfair">Modular Furniture</h4>
+              <p>Custom pieces that marry form, function, and finesse.</p>
+              <a href="gallery.html" class="scl-btn">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- PROCESS TIMELINE -->
+  <section class="section-padding" style="background:#F8F8F8;">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="badge bg-brand-gold text-white px-4 py-2 rounded-pill">HOW WE WORK</span>
+        <h2 class="display-4 playfair mt-3">Our <span class="brand-gold">Process</span></h2>
+      </div>
+      <div class="process-timeline">
+        <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+          <div class="ps-num">01</div>
+          <i class="fas fa-comments ps-icon"></i>
+          <h5 class="playfair">Consultation</h5>
+          <p>We understand your space, needs and style preferences.</p>
+        </div>
+        <div class="process-step" data-aos="fade-up" data-aos-delay="200">
+          <div class="ps-num">02</div>
+          <i class="fas fa-pen-ruler ps-icon"></i>
+          <h5 class="playfair">Design</h5>
+          <p>Our designers craft a 3D layout tailored to your home.</p>
+        </div>
+        <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+          <div class="ps-num">03</div>
+          <i class="fas fa-industry ps-icon"></i>
+          <h5 class="playfair">Manufacturing</h5>
+          <p>Premium materials are precision-crafted in our workshop.</p>
+        </div>
+        <div class="process-step" data-aos="fade-up" data-aos-delay="400">
+          <div class="ps-num">04</div>
+          <i class="fas fa-screwdriver-wrench ps-icon"></i>
+          <h5 class="playfair">Installation</h5>
+          <p>Clean, on-time installation with a final quality walkthrough.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- GALLERY PREVIEW with hover info -->
+  <section id="gallery" class="section-padding" style="background:#FFFFFF;">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="badge bg-brand-gold text-white px-4 py-2 rounded-pill">PORTFOLIO</span>
+        <h2 class="display-4 playfair mt-3">Our <span class="brand-gold">Creations</span></h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4 gallery-item" data-aos="zoom-in" data-aos-delay="100">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600&auto=format&fit=crop" alt="Modular kitchen design" />
+          <div class="overlay-info">
+            <h4>Modular Kitchen</h4>
+            <p>Elegant, ergonomic, and crafted with precision. Our kitchens are the heart of the home.</p>
+            <span class="badge-red">Explore</span>
+          </div>
+        </div>
+        <div class="col-md-4 gallery-item" data-aos="zoom-in" data-aos-delay="200">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop" alt="Interior design" />
+          <div class="overlay-info">
+            <h4>Interior Design</h4>
+            <p>Full-spectrum residential & commercial interiors with a luxury lens.</p>
+            <span class="badge-red">Explore</span>
+          </div>
+        </div>
+        <div class="col-md-4 gallery-item" data-aos="zoom-in" data-aos-delay="300">
+          <img src="https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?w=600&auto=format&fit=crop" alt="Modular furniture" />
+          <div class="overlay-info">
+            <h4>Modular Furniture</h4>
+            <p>Custom pieces that marry form, function, and finesse.</p>
+            <span class="badge-red">Explore</span>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4" data-aos="fade-up">
+        <a href="#" class="btn-magnetic" style="border-color:red;color:red;">VIEW FULL GALLERY <i class="fas fa-arrow-right ms-2"></i></a>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- TESTIMONIALS / GOOGLE REVIEWS -->
+  <section class="section-padding" style="background:#F8F8F8;">
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up">
+        <span class="badge bg-brand-gold text-white px-4 py-2 rounded-pill">TESTIMONIALS</span>
+        <h2 class="display-4 playfair mt-3">Client <span class="brand-gold">Whispers</span></h2>
+        <div class="mt-3">
+          <span class="g-badge-google">
+            <i class="fab fa-google brand-gold"></i>
+            <span id="gOverallRating"><b>—</b> · <span id="gOverallCount">Loading Google reviews…</span></span>
+          </span>
+        </div>
+      </div>
+
+      <script defer async src='https://cdn.trustindex.io/loader.js?bb7d890773be779d0a16bbe4ee9'></script>
+    </div>
+  </section>
+ 
+  <!-- CTA + MAP -->
+  <section id="contact" class="section-padding" style="background:#111111;color:#FFFFFF;">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <h2 class="display-4 playfair">Let’s Create <span class="brand-gold">Your Dream</span> Kitchen</h2>
+          <p class="text-white-50 fw-light">Visit our studio or reach out. We’d love to hear your vision.</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="tel:+919822596124" class="btn-magnetic" style="border-color:red;color:#fff;"><i class="fas fa-phone me-2"></i>+91 98225 96124</a>
+            <a href="#" class="btn-magnetic" style="border-color:red;color:#fff;"><i class="fab fa-whatsapp me-2"></i>WhatsApp</a>
+          </div>
+          <div class="mt-4 text-white-50">
+            <p><i class="fas fa-map-pin brand-gold me-2"></i> Pune, Maharashtra, India</p>
+            <p><i class="fas fa-envelope brand-gold me-2"></i> info@kitchenminepune.in</p>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.261392345678!2d73.8479065599106!3d18.510618209795705!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c1e8b8e8b8e8%3A0xf6e8b3e8b3e8b3e8!2sPune!5e0!3m2!1sen!2sin!4v1650000000000" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- FOOTER -->
+  <footer class="footer-lux">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h4 class="playfair text-white">Kitchen<span class="brand-gold">Mine</span></h4>
+          <p class="text-white-50 fw-light mt-3">Pune, Maharashtra, India</p>
+          <p class="text-white-50 fw-light"><i class="fas fa-phone brand-gold me-2"></i>+91 98225 96124</p>
+          <p class="text-white-50 fw-light"><i class="fas fa-envelope brand-gold me-2"></i>info@kitchenminepune.in</p>
+          <div class="mt-3">
+            <a href="#" class="text-white-50 me-3"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-white-50 me-3"><i class="fab fa-pinterest"></i></a>
+            <a href="#" class="text-white-50"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-md-2">
+          <h6 class="text-white">Quick</h6>
+          <ul class="list-unstyled fw-light">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-2">
+          <h6 class="text-white">Services</h6>
+          <ul class="list-unstyled fw-light">
+            <li><a href="modular-kitchen.html">Modular Kitchen</a></li>
+            <li><a href="interior-designers.html">Interior Designers</a></li>
+            <li><a href="modular-furniture.html">Modular Furniture</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6 class="text-white">Newsletter</h6>
+          <div class="input-group mt-2">
+            <input type="email" class="form-control bg-transparent text-white border-brand-gold" placeholder="Your email" />
+            <button class="btn btn-brand-gold" type="button"><i class="fas fa-arrow-right"></i></button>
+          </div>
+          <p class="text-white-50 small mt-2">Subscribe for latest offers & updates</p>
+        </div>
+      </div>
+      <hr class="border-secondary" />
+      <div class="text-center text-white-50 small fw-light">© 2026 Kitchen Mine — Crafted with precision & soul.</div>
+    </div>
+  </footer>
+ 
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: false, mirror: true, offset: 40 });
+ 
+    // custom cursor
+    const cursor = document.getElementById('customCursor');
+    document.addEventListener('mousemove', (e) => {
+      cursor.style.left = e.clientX - 16 + 'px';
+      cursor.style.top = e.clientY - 16 + 'px';
+    });
+    document.querySelectorAll('a, button, .glass-card, .btn-magnetic, .gallery-item').forEach(el => {
+      el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+      el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+    });
+ 
+    // hero slider: text + image + buttons all change together, fade transition, autoplay 5s
+    (function () {
+      const heroSlides = [
+        {
+          img: "kitchen.jpg",
+          badge: '✦ PREMIUM MODULAR KITCHEN',
+          title: 'Luxury Modular Kitchens <span class="gold">Crafted for Modern Homes</span>',
+          desc: 'Beautiful, functional and space-saving modular kitchens designed with premium materials and expert craftsmanship.',
+          btn1: 'Explore Kitchens', btn1Href: 'gallery.html',
+          btn2: 'Free Consultation', btn2Href: 'contact.html'
+        },
+        {
+          img: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&auto=format&fit=crop",
+          badge: '✦ PREMIUM INTERIOR DESIGNERS',
+          title: 'Elegant Interior Designs That <span class="gold">Reflect Your Lifestyle</span>',
+          desc: 'Transform your home with stylish interiors, smart planning and customized solutions tailored to your family.',
+          btn1: 'View Interiors', btn1Href: 'gallery.html',
+          btn2: 'Book Consultation', btn2Href: 'contact.html'
+        },
+        {
+          img: "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?w=900&auto=format&fit=crop",
+          badge: '✦ PREMIUM MODULAR FURNITURE',
+          title: 'Custom Modular Furniture Designed to <span class="gold">Maximize Every Space</span>',
+          desc: 'Modern wardrobes, TV units, storage systems and custom furniture built for comfort and luxury.',
+          btn1: 'Explore Furniture', btn1Href: 'gallery.html',
+          btn2: 'Get Quote', btn2Href: 'contact.html'
+        }
+      ];
+      const heroTitle = document.getElementById('heroTitle');
+      const heroDesc = document.getElementById('heroDesc');
+      const heroImg = document.getElementById('heroImg');
+      const heroBtn2 = document.getElementById('heroBtn2');
+      const heroDots = document.querySelectorAll('#heroDots button');
+      const heroProgressBar = document.getElementById('heroProgressBar');
+      const heroPrev = document.getElementById('heroPrev');
+      const heroNext = document.getElementById('heroNext');
+      let heroCurrent = 0, heroTimer, progressTimer;
+      const AUTOPLAY_MS = 5000;
+ 
+      function renderSlide(idx) {
+        const s = heroSlides[idx];
+        heroTitle.classList.add('hero-fade-out');
+        heroDesc.classList.add('hero-fade-out');
+        heroImg.style.opacity = 0;
+        setTimeout(() => {
+          heroTitle.innerHTML = s.title;
+          heroDesc.textContent = s.desc;
+          heroImg.src = s.img;
+          heroBtn2.textContent = s.btn1;
+          heroBtn2.setAttribute('href', s.btn1Href);
+          heroTitle.classList.remove('hero-fade-out');
+          heroDesc.classList.remove('hero-fade-out');
+          heroImg.style.opacity = 1;
+        }, 300);
+        heroDots.forEach(d => d.classList.remove('active'));
+        if (heroDots[idx]) heroDots[idx].classList.add('active');
+      }
+      function goToHero(idx) {
+        heroCurrent = (idx + heroSlides.length) % heroSlides.length;
+        renderSlide(heroCurrent);
+        restartAutoplay();
+      }
+      function nextHero() { goToHero(heroCurrent + 1); }
+      function prevHero() { goToHero(heroCurrent - 1); }
+      function restartAutoplay() {
+        clearInterval(heroTimer); clearInterval(progressTimer);
+        let elapsed = 0;
+        heroProgressBar.style.width = '0%';
+        progressTimer = setInterval(() => {
+          elapsed += 50;
+          heroProgressBar.style.width = Math.min(100, (elapsed / AUTOPLAY_MS) * 100) + '%';
+        }, 50);
+        heroTimer = setInterval(nextHero, AUTOPLAY_MS);
+      }
+      if (heroTitle) {
+        heroDots.forEach(dot => dot.addEventListener('click', () => goToHero(parseInt(dot.getAttribute('data-i'), 10))));
+        if (heroNext) heroNext.addEventListener('click', nextHero);
+        if (heroPrev) heroPrev.addEventListener('click', prevHero);
+        restartAutoplay();
+      }
+    })();
+ 
+    // about image parallax on scroll
+    (function () {
+      const img = document.getElementById('aboutParallaxImg');
+      if (!img) return;
+      window.addEventListener('scroll', () => {
+        const rect = img.getBoundingClientRect();
+        const winH = window.innerHeight;
+        if (rect.top < winH && rect.bottom > 0) {
+          const progress = (winH - rect.top) / (winH + rect.height);
+          const shift = (progress - 0.5) * 40;
+          img.style.transform = `translateY(${shift}px)`;
+        }
+      }, { passive: true });
+    })();
+ 
+    // button ripple effect
+    document.querySelectorAll('.btn-gold-solid, .btn-gold-outline, .btn-quote-gold').forEach(btn => {
+      btn.addEventListener('click', function (e) {
+        const rect = this.getBoundingClientRect();
+        const ripple = document.createElement('span');
+        ripple.className = 'btn-ripple';
+        ripple.style.left = (e.clientX - rect.left) + 'px';
+        ripple.style.top = (e.clientY - rect.top) + 'px';
+        this.appendChild(ripple);
+        setTimeout(() => ripple.remove(), 650);
+      });
+    });
+ 
+    // services dropdown: hover-intent with delay, no flicker (desktop); click-to-toggle (mobile), handled below
+    document.querySelectorAll('.services-item').forEach(item => {
+      const dropdown = item.querySelector('.mega-dropdown');
+      let closeTimer;
+      function openDrop() { clearTimeout(closeTimer); dropdown.classList.add('force-open'); }
+      function closeDrop() { closeTimer = setTimeout(() => dropdown.classList.remove('force-open'), 260); }
+      item.addEventListener('mouseenter', () => { if (window.innerWidth > 991) openDrop(); });
+      item.addEventListener('mouseleave', () => { if (window.innerWidth > 991) closeDrop(); });
+    });
+ 
+    // scroll progress
+    window.addEventListener('scroll', () => {
+      const winScroll = document.documentElement.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      document.getElementById('scrollProgress').style.width = (winScroll / height) * 100 + '%';
+    });
+ 
+    // counter animation
+    const counters = document.querySelectorAll('.stat-number, .hero-mini-stats .num');
+    const speed = 200;
+    counters.forEach(counter => {
+      const updateCount = () => {
+        const target = +counter.getAttribute('data-count');
+        const count = +counter.innerText.replace(/,/g,'');
+        if (count < target) {
+          counter.innerText = Math.ceil(count + target / speed);
+          setTimeout(updateCount, 20);
+        } else {
+          counter.innerText = target;
+        }
+      };
+      const observer = new IntersectionObserver((entries) => {
+        if (entries[0].isIntersecting) { updateCount(); }
+      }, { threshold: 0.5 });
+      observer.observe(counter);
+    });
+ 
+    // header scroll state
+    window.addEventListener('scroll', () => {
+      const header = document.getElementById('siteHeader');
+      header.classList.toggle('scrolled', window.scrollY > 80);
+    });
+ 
+    // mobile menu toggle
+    const mnavToggle = document.getElementById('mnavToggle');
+    const centerNav = document.getElementById('centerNav');
+    const navOverlay = document.getElementById('navOverlay');
+    function closeMobileNav() {
+      centerNav.classList.remove('open');
+      navOverlay.classList.remove('open');
+      document.querySelectorAll('.services-item.mob-open').forEach(el => el.classList.remove('mob-open'));
+      mnavToggle.innerHTML = '<i class="fas fa-bars"></i>';
+    }
+    if (mnavToggle) {
+      mnavToggle.addEventListener('click', () => {
+        const isOpen = centerNav.classList.toggle('open');
+        navOverlay.classList.toggle('open', isOpen);
+        mnavToggle.innerHTML = isOpen ? '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+      });
+    }
+    if (navOverlay) navOverlay.addEventListener('click', closeMobileNav);
+
+    // MOBILE NAV FIX (added): close mobile menu when a regular link is tapped
+    document.querySelectorAll('#centerNav > li > a:not(#servicesToggle)').forEach(function (link) {
+      link.addEventListener('click', function () {
+        if (window.innerWidth <= 991) { closeMobileNav(); }
+      });
+    });
+    document.querySelectorAll('#centerNav .mega-item').forEach(function (link) {
+      link.addEventListener('click', function () {
+        if (window.innerWidth <= 991) { closeMobileNav(); }
+      });
+    });
+
+ 
+    // services mega dropdown: click-to-toggle on mobile, hover on desktop (CSS handles desktop)
+    const servicesToggle = document.getElementById('servicesToggle');
+    if (servicesToggle) {
+      servicesToggle.addEventListener('click', (e) => {
+        if (window.innerWidth <= 991) {
+          e.preventDefault();
+          servicesToggle.closest('.services-item').classList.toggle('mob-open');
+        }
+      });
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+ 
+
